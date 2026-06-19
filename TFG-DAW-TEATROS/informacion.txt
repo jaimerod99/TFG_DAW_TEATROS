@@ -1,0 +1,2 @@
+API obrasTeatrales:https://dracor.org/api/v1/corpora/span
+key ollama:ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJ5DZxzPwqqf42PsX5o9MRyZRfERWqesgmhtiEMT1Crq
